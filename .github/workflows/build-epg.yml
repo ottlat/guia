@@ -1,0 +1,55 @@
+name: Build combined XMLTV guide
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+  push:
+    paths:
+      - "inventory/channels.json"
+      - "scripts/build_epg.py"
+      - ".github/workflows/build-epg.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: combined-epg
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout public guide repository
+        uses: actions/checkout@v4
+
+      - name: Checkout private channel selection
+        uses: actions/checkout@v4
+        with:
+          repository: ottlat/guia-config
+          ref: main
+          token: ${{ secrets.CONFIG_REPO_TOKEN }}
+          path: config
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate combined XMLTV
+        env:
+          SELECTION_FILE: config/selection.json
+        run: python scripts/build_epg.py
+
+      - name: Publish XMLTV files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg.xml epg.xml.gz validation.json
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "Update combined XMLTV guide"
+            git push
+          fi
