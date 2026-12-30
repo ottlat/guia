@@ -2,32 +2,32 @@
   "status": "ok",
   "selected_channels": 148,
   "published_channels": 148,
-  "programmes": 12805,
+  "programmes": 12780,
   "missing_channels": [],
   "sources": [
     {
       "repo": "mov.pe",
       "status": "ok",
       "selected_channels_found": 93,
-      "programmes": 9391
+      "programmes": 9363
     },
     {
       "repo": "mov.co",
       "status": "ok",
       "selected_channels_found": 25,
-      "programmes": 2113
+      "programmes": 2112
     },
     {
       "repo": "mov.ar",
       "status": "ok",
       "selected_channels_found": 2,
-      "programmes": 96
+      "programmes": 103
     },
     {
       "repo": "mov.cl",
       "status": "ok",
       "selected_channels_found": 8,
-      "programmes": 596
+      "programmes": 599
     },
     {
       "repo": "mov.es",
@@ -63,7 +63,7 @@
       "repo": "clarotv",
       "status": "ok",
       "selected_channels_found": 10,
-      "programmes": 164
+      "programmes": 158
     },
     {
       "repo": "gatotv",
