@@ -1,0 +1,75 @@
+{
+  "status": "ok",
+  "selected_channels": 10,
+  "published_channels": 10,
+  "programmes": 593,
+  "missing_channels": [],
+  "sources": [
+    {
+      "repo": "mov.pe",
+      "status": "ok",
+      "selected_channels_found": 10,
+      "programmes": 593
+    },
+    {
+      "repo": "mov.co",
+      "status": "ok",
+      "selected_channels_found": 0,
+      "programmes": 0
+    },
+    {
+      "repo": "mov.ar",
+      "status": "ok",
+      "selected_channels_found": 0,
+      "programmes": 0
+    },
+    {
+      "repo": "mov.cl",
+      "status": "ok",
+      "selected_channels_found": 0,
+      "programmes": 0
+    },
+    {
+      "repo": "mov.es",
+      "status": "ok",
+      "selected_channels_found": 0,
+      "programmes": 0
+    },
+    {
+      "repo": "dtv.pe",
+      "status": "ok",
+      "selected_channels_found": 0,
+      "programmes": 0
+    },
+    {
+      "repo": "dtv.co",
+      "status": "ok",
+      "selected_channels_found": 0,
+      "programmes": 0
+    },
+    {
+      "repo": "dtv.cl",
+      "status": "ok",
+      "selected_channels_found": 0,
+      "programmes": 0
+    },
+    {
+      "repo": "dtv.uy",
+      "status": "ok",
+      "selected_channels_found": 0,
+      "programmes": 0
+    },
+    {
+      "repo": "clarotv",
+      "status": "ok",
+      "selected_channels_found": 0,
+      "programmes": 0
+    },
+    {
+      "repo": "gatotv",
+      "status": "ok",
+      "selected_channels_found": 0,
+      "programmes": 0
+    }
+  ]
+}
