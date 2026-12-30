@@ -24,3 +24,13 @@ Panel para consultar y seleccionar canales de los 11 proyectos EPG de ottlat.
 ## Privacidad
 
 No subir `selection.json` a este repositorio público. La selección debe permanecer en `ottlat/guia-config`.
+
+## Activación inicial
+
+1. En **Settings → Pages**, configura **Deploy from a branch**, rama `main`, carpeta `/ (root)`. La dirección del panel será `https://ottlat.github.io/guia/`.
+2. Crea un token **Fine-grained** de GitHub con acceso únicamente al repositorio privado `ottlat/guia-config` y permiso **Contents: Read-only**.
+3. En `ottlat/guia`, entra en **Settings → Secrets and variables → Actions → New repository secret**. Nombre: `CONFIG_REPO_TOKEN`; valor: el token recién creado. No compartas el token ni lo publiques.
+4. En el panel, exporta `selection.json` y súbelo al repositorio privado `ottlat/guia-config`, reemplazando el archivo existente.
+5. En `ottlat/guia`, abre **Actions → Build combined XMLTV guide → Run workflow** para generar la primera guía. Después se actualizará cada seis horas.
+
+La acción cancela la publicación si una fuente falla, si falta algún canal seleccionado o si la selección está vacía. Los archivos públicos resultantes serán `epg.xml`, `epg.xml.gz` y `validation.json`.
