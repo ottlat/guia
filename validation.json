@@ -70,6 +70,11 @@
       "status": "ok",
       "selected_channels_found": 7,
       "programmes": 320
+    },
+    {
+      "repo": "40media",
+      "status": "skipped",
+      "reason": "No hay canales de esta fuente seleccionados"
     }
   ]
 }
