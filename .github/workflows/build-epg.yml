@@ -3,7 +3,7 @@ name: Build combined XMLTV guide
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "47 */3 * * *"
   push:
     paths:
       - "inventory/channels.json"
