@@ -20,6 +20,9 @@ def download(url):
         return response.read()
 
 def raw_url(source):
+    # Sources published through GitHub Pages Actions can provide a direct XML URL.
+    if source.get("direct_url"):
+        return source["direct_url"]
     path = source["xml_path"]
     if source["branch"] == "gh-pages":
         return f'https://raw.githubusercontent.com/ottlat/{source["repo"]}/gh-pages/{path}'
@@ -40,7 +43,16 @@ def main():
     programmes = {}
     source_report = []
     errors = []
+    source_channel_ids = {}
+    for channel in inventory["channels"]:
+        source_channel_ids.setdefault(channel["source"], set()).add(channel["id"])
+
     for source in inventory["sources"]:
+        # Optional sources are queried only when at least one of their channels is selected.
+        if source.get("optional") and not (selected & source_channel_ids.get(source["repo"], set())):
+            source_report.append({"repo": source["repo"], "status": "skipped",
+                                  "reason": "No hay canales de esta fuente seleccionados"})
+            continue
         try:
             data = download(raw_url(source))
             root = ET.fromstring(data)
