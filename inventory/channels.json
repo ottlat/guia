@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30",
-  "total_channels": 3462,
-  "unique_ids": 3462,
+  "generated_at": "2027-01-02T16:50:40.091Z",
+  "total_channels": 3474,
+  "unique_ids": 3474,
   "sources": [
     {
       "repo": "mov.pe",
@@ -91,6 +91,15 @@
       "xml_path": "public/epg.xml",
       "xml_url": "https://ottlat.github.io/gatotv/epg.xml",
       "channel_count": 470
+    },
+    {
+      "repo": "40media",
+      "name": "40media Group",
+      "branch": "main",
+      "xml_path": "epg.xml",
+      "direct_url": "https://ottlat.github.io/40media/epg.xml",
+      "channel_count": 12,
+      "optional": true
     }
   ],
   "channels": [
@@ -20865,6 +20874,78 @@
       "name": "Canal ZooMoo Latinoamérica",
       "source": "gatotv",
       "provider": "GatoTV"
+    },
+    {
+      "id": "40media.entchannel",
+      "name": "ENT Channel",
+      "source": "40media",
+      "provider": "40media Group"
+    },
+    {
+      "id": "40media.entmovies",
+      "name": "ENT Movies",
+      "source": "40media",
+      "provider": "40media Group"
+    },
+    {
+      "id": "40media.entfamily",
+      "name": "ENT Family",
+      "source": "40media",
+      "provider": "40media Group"
+    },
+    {
+      "id": "40media.entextreme",
+      "name": "ENT Extreme",
+      "source": "40media",
+      "provider": "40media Group"
+    },
+    {
+      "id": "40media.entcomedy",
+      "name": "ENT Comedy",
+      "source": "40media",
+      "provider": "40media Group"
+    },
+    {
+      "id": "40media.entdrama",
+      "name": "ENT Drama",
+      "source": "40media",
+      "provider": "40media Group"
+    },
+    {
+      "id": "40media.entclassic",
+      "name": "ENT Classic",
+      "source": "40media",
+      "provider": "40media Group"
+    },
+    {
+      "id": "40media.entlife",
+      "name": "ENT Life",
+      "source": "40media",
+      "provider": "40media Group"
+    },
+    {
+      "id": "40media.totalmusic",
+      "name": "Totalmusic",
+      "source": "40media",
+      "provider": "40media Group"
+    },
+    {
+      "id": "40media.totalmusic.80s",
+      "name": "Totalmusic 80s",
+      "source": "40media",
+      "provider": "40media Group"
+    },
+    {
+      "id": "40media.totalmusic.00s",
+      "name": "Totalmusic 00s",
+      "source": "40media",
+      "provider": "40media Group"
+    },
+    {
+      "id": "40media.cuarentatv",
+      "name": "cuarentaTV",
+      "source": "40media",
+      "provider": "40media Group"
     }
   ]
 }
